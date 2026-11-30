@@ -1,5 +1,5 @@
 - Baozi Store
-Este projeto foi desenvolvido como atividade prática da disciplina de Desenvolvimento Web Back-End.
+Este projeto foi desenvolvido como trabalho acadêmico do curso de Análise e Desenvolvimento de Sistemas.
 
 - Sobre o projeto
 A Baozi Store é uma loja fictícia que trabalha com a venda de pãozinho chinês. A ideia do trabalho 
